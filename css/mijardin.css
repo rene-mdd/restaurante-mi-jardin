@@ -16,6 +16,8 @@
 .gallery-block.primary-bg .border { border-color: #ffffff !important; }
 .footer .main-footer .footer-widget ul.widget-list li a:hover .details p { color: #a88400; }
 .navbar-brand img { height: 84px; width: auto; }
+img { height: auto; }
+.insta-box img, .home-banner .carousel-inner .item img { object-fit: cover; }
 .home-banner picture, .home-banner picture img { display: block; width: 100%; }
 .home-banner .carousel-inner .item .carousel-caption h2 { margin-bottom: 22px; }
 .menu-listing .rightbar h5 { white-space: nowrap; }
@@ -27,4 +29,16 @@
 .lema { max-width: 860px; margin: 0 auto; }
 .btn-whatsapp i, .btn i.fa { margin-right: 8px; }
 .insta-box a { display: block; height: 100%; }
-@media (max-width: 991px) { .navbar-brand img { height: 60px; } }
+.videos-bar { background: #111111; }
+.videos-bar h5 { font-size: 50px; line-height: 1; }
+.videos-bar h4 { font-size: 40px; font-weight: bold; font-family: 'Futura PT'; letter-spacing: 2px; }
+.video-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.video-card { margin: 0; }
+.video-card video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #222; border: 3px solid #f2c40f; }
+.video-card figcaption { color: #ffffff; text-align: center; font-family: 'Futura PT'; letter-spacing: 1px; margin-top: 10px; font-size: 15px; }
+@media (max-width: 991px) {
+  .navbar-brand img { height: 60px; }
+  .video-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .video-card { scroll-snap-align: center; }
+  .videos-bar h4 { font-size: 28px; }
+}

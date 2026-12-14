@@ -15,6 +15,17 @@
       window.open(WA + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
     });
   });
+  // videos: se cargan y reproducen solo cuando están en pantalla
+  var vids = document.querySelectorAll('.video-card video');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { var p = en.target.play(); if (p) p.catch(function () {}); }
+        else en.target.pause();
+      });
+    }, { threshold: 0.4 });
+    vids.forEach(function (v) { io.observe(v); });
+  }
   // fecha mínima = hoy
   var t = new Date(), iso = new Date(t.getTime() - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   document.querySelectorAll('input[type=date]').forEach(function (i) { i.min = iso; });
