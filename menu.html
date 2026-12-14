@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Menú | Mi Jardín Resto Bar</title>
+      <meta name="description" content="Menú de Mi Jardín Resto Bar en Cabrera: pizzas al horno de leña, pescados, mariscos, carnes, pastas, comida criolla y mexicana. Precios en RD$.">
+      <link rel="canonical" href="https://restaurantemijardin.com/menu.html">
+      <meta property="og:type" content="restaurant">
+      <meta property="og:title" content="Menú | Mi Jardín Resto Bar">
+      <meta property="og:description" content="Menú de Mi Jardín Resto Bar en Cabrera: pizzas al horno de leña, pescados, mariscos, carnes, pastas, comida criolla y mexicana. Precios en RD$.">
+      <meta property="og:image" content="https://restaurantemijardin.com/images/hero-2.webp">
+      <meta property="og:locale" content="es_DO">
+      <meta name="theme-color" content="#111111">
+      <link rel="icon" type="image/png" href="images/favicon.png">
+      <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="stylesheet" href="css/font-awesome.min.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
+      <link rel="stylesheet" href="font/stylesheet.css">
+      <link rel="stylesheet" href="css/bootstrap.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/responsive.css">
+      <link rel="stylesheet" href="css/animate.min.css">
+      <link rel="stylesheet" href="css/mijardin.css">
+   </head>
+   <body>
+      <a href="#" id="toTopBtn" class="cd-top text-replace js-cd-top cd-top--fade-out" aria-label="Subir"><i class="fa fa-caret-up" aria-hidden="true"></i></a>
+      <header class="header-area sticky">
+         <div class="container">
+            <div class="row">
+               <nav class="navbar navbar-expand-lg navbar-light p-0">
+                  <a class="navbar-brand p-0 wow slideInLeft" href="index.html"><img src="images/logo.webp" alt="Mi Jardín Resto Bar" width="360" height="152"></a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Abrir menú">
+                     <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                     <ul class="navbar-nav ms-auto wow slideInUp">
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white active" aria-current="page" href="menu.html">Menú</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="galeria.html">Galería</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="contacto.html">Contacto</a>
+                        </li>
+                     </ul>
+                     <div class="d-flex">
+                        <button class="btn btn-primary wow slideInRight" data-bs-toggle="modal" data-bs-target="#reservaModal" type="button">Reservar</button>
+                     </div>
+                  </div>
+               </nav>
+            </div>
+         </div>
+      </header>
+      <!-- Modal de reserva -->
+      <div class="modal fade" id="reservaModal" tabindex="-1" aria-labelledby="reservaModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <h5 class="modal-title" id="reservaModalLabel">Reserva tu mesa</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+               </div>
+               <div class="modal-body">
+                  <form class="reservation-form js-wa" novalidate data-intro="¡Hola, Mi Jardín! Quiero reservar una mesa.">
+                     <div class="row reservation-form">
+                        <div class="col-lg-12 formrow mb-3">
+                           <input type="date" class="form-control w-100" data-label="Fecha" required aria-label="Fecha">
+                        </div>
+                        <div class="col-lg-12 formrow mb-3">
+                           <div class="arrowadd"><select class="form-control" data-label="Hora" required ><option value="" disabled selected>Hora</option><option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option><option>2:30 PM</option><option>3:00 PM</option><option>3:30 PM</option><option>4:00 PM</option><option>4:30 PM</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option><option>10:00 PM</option></select></div>
+                           <div class="input-group-prepend"><img src="images/clock.png" alt="" width="24" height="24"></div>
+                        </div>
+                        <div class="col-lg-12 formrow mb-3">
+                           <div class="arrowadd"><select class="form-control" data-label="Personas" required><option value="" disabled selected>Personas</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>Más de 12</option></select></div>
+                           <div class="input-group-prepend"><img src="images/user.png" alt="" width="23" height="26"></div>
+                        </div>
+                        <div class="col-lg-12 formrow formbtn">
+                           <button type="submit" class="btn btn-primary w-100"><i class="fa fa-whatsapp" aria-hidden="true"></i>Reservar por WhatsApp</button>
+                        </div>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+      <main>
+         <section class="banner-inner border-zigzag-up" style="background-image: url('images/bg-menu.webp');">
+            <div class="container">
+                <h1 class="banner-title text-uppercase text-center text-white wow slideInLeft">Nuestro menú</h1>
+            </div>
+         </section>
+
+         <section class="order-menu py-110 pb-0">
+            <div class="container">
+               <div class="btn-row mb-5">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#reservaModal" class="btn btn-primary btn-white wow slideInLeft">¿Una celebración? Reserva aquí</a>
+                  <a href="https://wa.me/18095898484?text=%C2%A1Hola%2C%20Mi%20Jard%C3%ADn%21%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" class="btn btn-primary wow slideInRight"><i class="fa fa-whatsapp" aria-hidden="true"></i>Pedir por WhatsApp</a>
+               </div>
+               <div class="tabs-bar text-center">
+                  <ul class="nav nav-pills mb-5 wow slideInUp" role="tablist">
+                     <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-mar-btn" data-bs-toggle="pill" data-bs-target="#tab-mar" type="button" role="tab" aria-controls="tab-mar" aria-selected="true">Del Mar</button>
+                     </li>
+                     <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-carnes-btn" data-bs-toggle="pill" data-bs-target="#tab-carnes" type="button" role="tab" aria-controls="tab-carnes" aria-selected="false">Carnes y Pollo</button>
+                     </li>
+                     <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-pizzas-btn" data-bs-toggle="pill" data-bs-target="#tab-pizzas" type="button" role="tab" aria-controls="tab-pizzas" aria-selected="false">Pizzas</button>
+                     </li>
+                     <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-criollo-btn" data-bs-toggle="pill" data-bs-target="#tab-criollo" type="button" role="tab" aria-controls="tab-criollo" aria-selected="false">Criollo y Mexicano</button>
+                     </li>
+                     <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-pastas-btn" data-bs-toggle="pill" data-bs-target="#tab-pastas" type="button" role="tab" aria-controls="tab-pastas" aria-selected="false">Pastas y Burgers</button>
+                     </li>
+                     <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-picaderas-btn" data-bs-toggle="pill" data-bs-target="#tab-picaderas" type="button" role="tab" aria-controls="tab-picaderas" aria-selected="false">Picaderas</button>
+                     </li>
+                  </ul>
+                  <div class="tab-content">
+                     <div class="tab-pane fade show active" id="tab-mar" role="tabpanel" aria-labelledby="tab-mar-btn">
+                        <div class="menubar">
+                           <div class="row">
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInLeft">
+                                    <h5 class="mb-4 cursive-title primary">Pescados</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Filete de Mero a la Plancha</h5>
+                                             <p>Mero a la plancha con ajo y limón.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$590</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Filete de Mero al Coco</h5>
+                                             <p>En salsa de coco, al estilo de la costa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$620</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Filete de Mero Empanizado</h5>
+                                             <p>Crujientito por fuera, jugoso por dentro.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$590</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Dedos de Mero</h5>
+                                             <p>Tiritas de mero empanizadas, ideales pa&#x27; picar.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$580</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Cotorra Frita o al Coco</h5>
+                                             <p>Pescado entero, frito o en salsa de coco.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$765</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Filete de Dorado</h5>
+                                             <p>Dorado a la plancha con el toque de la casa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$900</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chillo al Vapor</h5>
+                                             <p>Chillo entero cocido al vapor.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$850</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chillo al Coco</h5>
+                                             <p>Chillo entero en salsa de coco.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$850</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chillo a la Plancha o Frito</h5>
+                                             <p>Chillo entero, como a ti te guste.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$850</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Salmón a la Plancha</h5>
+                                             <p>Salmón a la plancha, sencillo y sabroso.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$950</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="sky-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Mariscos</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Camarones</h5>
+                                             <p>Camarones preparados a tu gusto.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$900</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Camarones Empanizados</h5>
+                                             <p>Dorados y crujientes.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$900</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Cangrejo a la Criolla</h5>
+                                             <p>Guisado criollo con el sazón de la casa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$900</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Lambí</h5>
+                                             <p>Lambí tierno preparado a tu gusto.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$900</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pulpo</h5>
+                                             <p>Pulpo tierno con el sazón de la casa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$900</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Salpicón de Mariscos</h5>
+                                             <p>Mariscos frescos en ensalada fría.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,050</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Ceviche de Mariscos</h5>
+                                             <p>Mariscos curados en limón.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$980</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Langostino</h5>
+                                             <p>Langostinos jugosos a tu gusto.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,200</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Langosta</h5>
+                                             <p>La reina del mar, preparada a tu gusto.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,400</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="tab-pane fade" id="tab-carnes" role="tabpanel" aria-labelledby="tab-carnes-btn">
+                        <div class="menubar">
+                           <div class="row">
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInLeft">
+                                    <h5 class="mb-4 cursive-title primary">Carnes</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Filete de Cerdo Marinado</h5>
+                                             <p>Marinado en casa y a la parrilla.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$600</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chuleta a la Plancha BBQ</h5>
+                                             <p>Chuleta jugosa con salsa BBQ.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$625</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Costilla de Cerdo BBQ</h5>
+                                             <p>Costillas bañadas en salsa BBQ.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$650</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Filete de Res al Miñón</h5>
+                                             <p>Filete de res tierno, un clásico.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,120</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Ribeye</h5>
+                                             <p>Corte jugoso a la parrilla.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$785</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Churrasco</h5>
+                                             <p>A la parrilla, bien sazonado.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$785</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Parrillada Mixta</h5>
+                                             <p>Variedad de carnes pa&#x27; compartir.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,100</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Rebozada de Res</h5>
+                                             <p>Res rebozada, crujiente y dorada.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,000</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Bistec Encebollado</h5>
+                                             <p>Bistec criollo con bastante cebolla.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,000</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Baby Back Ribs BBQ</h5>
+                                             <p>Costillitas tiernas bañadas en BBQ.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,530</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="sky-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 mb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Pollo</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pollo a la Plancha</h5>
+                                             <p>Pechuga a la plancha bien sazonada.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$450</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pechurina</h5>
+                                             <p>Tiritas de pechuga empanizadas.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$450</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pollo al Curry</h5>
+                                             <p>Pollo en salsa de curry.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$560</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Cordon Bleu</h5>
+                                             <p>Pechuga rellena de jamón y queso.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$650</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Chofán</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chofán Mixto</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$920</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chofán de Camarones</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$835</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chofán de Lambí</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$685</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chofán de Mariscos</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$850</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="tab-pane fade" id="tab-pizzas" role="tabpanel" aria-labelledby="tab-pizzas-btn">
+                        <div class="menubar">
+                           <div class="row">
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInLeft">
+                                    <h5 class="mb-4 cursive-title primary">Pizzas</h5><p class="menu-note">Artesanales, al horno de leña</p>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Queso</h5>
+                                             <p class="menu-sizes">Pequeña 320 · Mediana 660 · Grande 660</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$320</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pepperoni</h5>
+                                             <p class="menu-sizes">Pequeña 340 · Mediana 760 · Grande 985</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$340</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Jamón</h5>
+                                             <p class="menu-sizes">Pequeña 380 · Mediana 720 · Grande 925</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$380</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Vegetales</h5>
+                                             <p class="menu-sizes">Pequeña 390 · Mediana 720 · Grande 925</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$390</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Italiana</h5>
+                                             <p class="menu-sizes">Pequeña 390 · Mediana 820 · Grande 975</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$390</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Diamante</h5>
+                                             <p class="menu-sizes">Pequeña 400 · Mediana 820 · Grande 975</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$400</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Lago Azul</h5>
+                                             <p class="menu-sizes">Pequeña 480 · Mediana 820 · Grande 975</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$480</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Arroyo Salado</h5>
+                                             <p class="menu-sizes">Pequeña 400 · Mediana 820 · Grande 975</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$400</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="sky-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Especiales</h5><p class="menu-note">Las de la casa</p>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Mirador Loma Alta</h5>
+                                             <p class="menu-sizes">Pequeña 480 · Mediana 950 · Grande 1,130</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$480</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Orchid Bay</h5>
+                                             <p class="menu-sizes">Pequeña 480 · Mediana 810 · Grande 985</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$480</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>De la Catalina</h5>
+                                             <p class="menu-sizes">Pequeña 480 · Mediana 810 · Grande 985</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$480</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>La Piscina Cabrereña</h5>
+                                             <p class="menu-sizes">Pequeña 566 · Mediana 1,150 · Grande 1,650</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$566</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Playa Grande Mariscos</h5>
+                                             <p class="menu-sizes">Pequeña 620 · Mediana 1,225 · Grande 1,800</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$620</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Priscila</h5>
+                                             <p class="menu-sizes">Pequeña 380 · Mediana 690 · Grande 850</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$380</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="tab-pane fade" id="tab-criollo" role="tabpanel" aria-labelledby="tab-criollo-btn">
+                        <div class="menubar">
+                           <div class="row">
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInLeft">
+                                    <h5 class="mb-4 cursive-title primary">Sabor Dominicano</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Rabo Encendido</h5>
+                                             <p>Rabo guisado a fuego lento, picantico.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$975</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Mondongo de Res</h5>
+                                             <p>Mondongo guisado al estilo criollo.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$535</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Paticas de Cerdo</h5>
+                                             <p>Guisadas como en casa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$475</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Chivo Guisado</h5>
+                                             <p>Chivo guisado con sazón criolla.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$975</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="sky-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Sabor Mexicano</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Tacos de Pollo o Res</h5>
+                                             <p>Con pico de gallo y guacamole.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$535</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Burritos de Pollo o Res</h5>
+                                             <p>Bien rellenos.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$535</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Quesadilla de Pollo o Res</h5>
+                                             <p>Tortilla dorada con queso derretido.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$500</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Fajita de Camarones</h5>
+                                             <p>Salteado de ajíes y cebolla.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,000</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Fajita de Pollo o Res</h5>
+                                             <p>Salteado de ajíes y cebolla.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$800 – 1,000</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Tacos Marineros</h5>
+                                             <p>Tacos rellenos de mariscos.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$500</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="tab-pane fade" id="tab-pastas" role="tabpanel" aria-labelledby="tab-pastas-btn">
+                        <div class="menubar">
+                           <div class="row">
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInLeft">
+                                    <h5 class="mb-4 cursive-title primary">Pastas</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pasta Arrabbiata</h5>
+                                             <p>Salsa de tomate picantica.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$450</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Spaghetti al Ajillo</h5>
+                                             <p>Ajo y aceite de oliva.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$450</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Spaghetti Boloñesa</h5>
+                                             <p>Salsa de carne y tomate.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$565</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Penne con Pollo</h5>
+                                             <p>Penne con pollo en salsa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$480</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pasta a la Crema</h5>
+                                             <p>Salsa blanca cremosa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$450</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pasta Carbonara</h5>
+                                             <p>Crema, tocineta y queso.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$480</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pollo Parmesano</h5>
+                                             <p>Pollo empanizado y gratinado.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$565</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Lasaña</h5>
+                                             <p>Capas de pasta, carne y queso.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$590</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pasta de Camarones</h5>
+                                             <p>Camarones salteados en salsa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$920</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pasta Marinera</h5>
+                                             <p>Mariscos variados en salsa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$1,000</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="sky-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 mb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Hamburguesas</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Cheeseburger</h5>
+                                             <p>Carne de res y queso derretido.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$590</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Pizza Burger</h5>
+                                             <p>Con salsa de pizza y mozzarella.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$590</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Jack Daniel’s Burger</h5>
+                                             <p>Con salsa Jack Daniel’s.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$650</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Beef Burger</h5>
+                                             <p>Carne de res jugosa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$650</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Burger de Salmón</h5>
+                                             <p>Salmón a la plancha en pan suave.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$650</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Sándwiches</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Club Sandwich</h5>
+                                             <p>El clásico de tres pisos.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$530</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Sandwich de Ribeye</h5>
+                                             <p>Ribeye en lascas.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$530</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Sandwich Pollo Parmesano</h5>
+                                             <p>Pollo empanizado y gratinado.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$470</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Sandwich de Pollo</h5>
+                                             <p>Pollo a la plancha.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$530</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Sandwich Pizza</h5>
+                                             <p>Con salsa de pizza y queso.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$440</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="tab-pane fade" id="tab-picaderas" role="tabpanel" aria-labelledby="tab-picaderas-btn">
+                        <div class="menubar">
+                           <div class="row">
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInLeft">
+                                    <h5 class="mb-4 cursive-title primary">Aperitivos</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Nachos Originales</h5>
+                                             <p>Con queso y pico de gallo.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$355</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Nachos Premium</h5>
+                                             <p>Cargaditos de todo.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$500</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Alitas BBQ</h5>
+                                             <p>Alitas bañadas en salsa BBQ.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$530</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Berenjenas Parmesana</h5>
+                                             <p>Gratinadas con salsa de tomate.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$355</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Calamares Rebozados</h5>
+                                             <p>Aros crujientes con salsa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$380</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Tostones Rellenos de Pollo</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$765</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Tostones de Lambí</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$920</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Tostones de Camarones</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$970</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                              <div class="col-lg-6 col-md-12 mb-4">
+                                 <div class="sky-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 mb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Ensaladas</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Ensalada Martinicito</h5>
+                                             <p>La ensalada de la casa.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$460</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Ensalada de Pollo</h5>
+                                             <p>Vegetales frescos y pollo a la plancha.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$495</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Ensalada Capresa</h5>
+                                             <p>Tomate, mozzarella y albahaca.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$490</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Ensalada César</h5>
+                                             <p>Lechuga romana, crutones y aderezo César.</p>
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$500</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                                 <div class="white-bg border-gray border-1 menu-in text-start pt-4 pe-5 ps-5 pb-4 wow slideInRight">
+                                    <h5 class="mb-4 cursive-title primary">Guarniciones</h5>
+                                    <ul class="menu-listing">
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Papas Fritas (pequeña)</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$100</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Papas Fritas (grande)</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$180</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Plátano Frito</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$100</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Puré de Papa</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$150</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Vegetales Salteados</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$120</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Guacamole</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$60</h5>
+                                          </div>
+                                       </li>
+                                       <li class="d-flex align-items-start">
+                                          <div class="leftbar">
+                                             <h5>Salsa Jack Daniel’s</h5>
+                                             
+                                          </div>
+                                          <div class="rightbar d-flex align-items-center">
+                                             <i class="fa fa-caret-right" aria-hidden="true"></i>
+                                             <h5>RD$65</h5>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <p class="text-center precios-nota">Precios en pesos dominicanos (RD$).</p>
+            </div>
+         </section>
+         <section class="book-order-bar pt-5 py-110">
+            <div class="container">
+               <div class="titlebar wow slideInLeft">
+                  <h4 class="text-default text-center font-Av"><span class="primary">PEDIDOS Y RESERVAS</span>: (809) 589-8484 · SERVICIO A DOMICILIO</h4>
+               </div>
+               <div class="btn-row mt-4 wow slideInRight">
+                  <a href="#" data-bs-toggle="modal" data-bs-target="#reservaModal" class="btn btn-primary btn-white">Reservar mesa</a>
+                  <a href="https://wa.me/18095898484?text=%C2%A1Hola%2C%20Mi%20Jard%C3%ADn%21%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" class="btn btn-black"><i class="fa fa-whatsapp" aria-hidden="true"></i>Pedir por WhatsApp</a>
+               </div>
+            </div>
+         </section>
+
+         <section class="Reservation-bar private-dining py-210 parallex">
+            <div class="container">
+               <h4 class="text-white text-center mb-5 text-uppercase wow slideInRight">Reserva tu mesa</h4>
+               <form class="reservation-form js-wa" novalidate data-intro="¡Hola, Mi Jardín! Quiero reservar una mesa.">
+                  <div class="row">
+                     <div class="col-lg-3 formrow wow slideInLeft">
+                        <input type="date" class="form-control w-100" data-label="Fecha" required aria-label="Fecha">
+                     </div>
+                     <div class="col-lg-3 formrow wow slideInUp">
+                        <div class="arrowadd"><select class="form-control" data-label="Hora" required ><option value="" disabled selected>Hora</option><option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option><option>2:30 PM</option><option>3:00 PM</option><option>3:30 PM</option><option>4:00 PM</option><option>4:30 PM</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option><option>10:00 PM</option></select></div>
+                        <div class="input-group-prepend"><img src="images/clock.png" alt="" width="24" height="24"></div>
+                     </div>
+                     <div class="col-lg-3 formrow wow slideInDown">
+                        <div class="arrowadd"><select class="form-control" data-label="Personas" required><option value="" disabled selected>Personas</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>Más de 12</option></select></div>
+                        <div class="input-group-prepend"><img src="images/user.png" alt="" width="23" height="26"></div>
+                     </div>
+                     <div class="col-lg-3 formrow formbtn wow slideInRight">
+                        <button type="submit" class="btn btn-primary w-100">Reservar</button>
+                     </div>
+                  </div>
+               </form>
+            </div>
+         </section>
+
+         <section class="Testimonial-block py-110 border-zigzag-up primary-bg content-white">
+            <div class="container">
+               <div class="testimonial-bar text-center lema wow slideInUp">
+                  <i class="primary fa fa-quote-left" aria-hidden="true"></i>
+                  <p class="reviewbar">Te invitamos a disfrutar de una experiencia gastronómica única, con una variedad de platos deliciosos y nuestras pizzas artesanales hechas al horno de leña.</p>
+                  <h6 class="review-name primary font-Av">– Mi Jardín Resto Bar</h6>
+               </div>
+            </div>
+         </section>
+      </main>
+      <footer class="footer">
+         <div class="main-footer sky-bg py-50">
+            <div class="container">
+               <div class="row">
+                  <h4 class="footer-title text-center text-uppercase wow slideInLeft">Encuéntranos</h4>
+                  <div class="row">
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInLeft">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="tel:+18095898484">
+                                    <i class="fa fa-phone" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Llámanos</h4>
+                                       <p>(809) 589-8484</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInUp">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="https://maps.app.goo.gl/igGLEeUxffZT9WiJ7" target="_blank" rel="noopener">
+                                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Ubicación</h4>
+                                       <p>Cabrera, María Trinidad Sánchez<br>República Dominicana</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInRight">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="mailto:alonzo2581@hotmail.com">
+                                    <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Correo</h4>
+                                       <p>alonzo2581@hotmail.com</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="copyright-bar white-bg py-50">
+            <div class="container">
+               <ul class="social-media d-md-flex align-items-center justify-content-center wow slideInLeft">
+                  <li><a href="https://wa.me/18095898484" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
+                  <li><a href="tel:+18095898484" aria-label="Llamar"><i class="fa fa-phone" aria-hidden="true"></i></a></li>
+                  <li><a href="https://maps.app.goo.gl/igGLEeUxffZT9WiJ7" target="_blank" rel="noopener" aria-label="Google Maps"><i class="fa fa-map-marker" aria-hidden="true"></i></a></li>
+               </ul>
+               <p class="text-default text-center mb-0 wow slideInRight">© 2026 Mi Jardín Resto Bar · Desde 2016</p>
+            </div>
+         </div>
+      </footer>
+      <script src="js/jquery.min.js"></script>
+      <script src="js/bootstrap.js"></script>
+      <script src="js/backtotop.js"></script>
+      <script src="js/animate.js"></script>
+      <script src="js/mijardin.js"></script>
+   </body>
+</html>

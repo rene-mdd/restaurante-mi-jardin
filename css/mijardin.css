@@ -1,0 +1,30 @@
+/* Mi Jardín: ajustes de marca sobre la plantilla */
+.primary { color: #a88400; }
+.home-banner .primary, .private-dining .primary, .bg-default .primary { color: #f2c40f; }
+.fixed-header { background: #111111 !important; }
+.fixed-header .btn-primary { background: #f2c40f; border-color: #f2c40f; color: #111111; }
+.btn-primary, .btn-primary:active { color: #111111 !important; }
+.btn-primary:hover, .btn-primary:focus { color: #111111 !important; border-color: #111111; }
+.btn-primary.btn-white { background: #ffffff; border-color: #ffffff; }
+.btn-primary.btn-white:hover { background: #f2c40f; border-color: #f2c40f; box-shadow: none !important; }
+.btn-outline:hover, .btn-outline:focus { color: #111111; }
+.book-order-bar .btn-white, .order-menu .btn-white { border-color: #111111 !important; }
+.primary-bg, .primary-bg h2, .primary-bg h4, .primary-bg h5, .primary-bg p,
+.primary-bg .text-white, .primary-bg .gallery-content { color: #111111 !important; }
+.primary-bg .gallery-content { border-color: #111111 !important; }
+.Testimonial-block.primary-bg .fa-quote-left { color: #111111 !important; }
+.gallery-block.primary-bg .border { border-color: #ffffff !important; }
+.footer .main-footer .footer-widget ul.widget-list li a:hover .details p { color: #a88400; }
+.navbar-brand img { height: 84px; width: auto; }
+.home-banner picture, .home-banner picture img { display: block; width: 100%; }
+.home-banner .carousel-inner .item .carousel-caption h2 { margin-bottom: 22px; }
+.menu-listing .rightbar h5 { white-space: nowrap; }
+.menu-note { font-family: 'Futura PT'; letter-spacing: 1px; color: #6c757d; margin: -14px 0 18px; font-size: 15px; }
+.menu-sizes { font-size: 14px; color: #6c757d; }
+.precios-nota { font-size: 15px; color: #6c757d; }
+.copyright-bar ul.social-media li a { font-size: 22px; color: #111111; }
+.copyright-bar ul.social-media li a:hover { color: #f2c40f; }
+.lema { max-width: 860px; margin: 0 auto; }
+.btn-whatsapp i, .btn i.fa { margin-right: 8px; }
+.insta-box a { display: block; height: 100%; }
+@media (max-width: 991px) { .navbar-brand img { height: 60px; } }

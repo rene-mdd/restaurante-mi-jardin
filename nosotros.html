@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Nosotros | Mi Jardín Resto Bar</title>
+      <meta name="description" content="Desde 2016 en Cabrera, República Dominicana: buena comida, buen ambiente y trato de familia.">
+      <link rel="canonical" href="https://restaurantemijardin.com/nosotros.html">
+      <meta property="og:type" content="restaurant">
+      <meta property="og:title" content="Nosotros | Mi Jardín Resto Bar">
+      <meta property="og:description" content="Desde 2016 en Cabrera, República Dominicana: buena comida, buen ambiente y trato de familia.">
+      <meta property="og:image" content="https://restaurantemijardin.com/images/hero-2.webp">
+      <meta property="og:locale" content="es_DO">
+      <meta name="theme-color" content="#111111">
+      <link rel="icon" type="image/png" href="images/favicon.png">
+      <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="stylesheet" href="css/font-awesome.min.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
+      <link rel="stylesheet" href="font/stylesheet.css">
+      <link rel="stylesheet" href="css/bootstrap.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/responsive.css">
+      <link rel="stylesheet" href="css/animate.min.css">
+      <link rel="stylesheet" href="css/mijardin.css">
+   </head>
+   <body>
+      <a href="#" id="toTopBtn" class="cd-top text-replace js-cd-top cd-top--fade-out" aria-label="Subir"><i class="fa fa-caret-up" aria-hidden="true"></i></a>
+      <header class="header-area sticky">
+         <div class="container">
+            <div class="row">
+               <nav class="navbar navbar-expand-lg navbar-light p-0">
+                  <a class="navbar-brand p-0 wow slideInLeft" href="index.html"><img src="images/logo.webp" alt="Mi Jardín Resto Bar" width="360" height="152"></a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Abrir menú">
+                     <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                     <ul class="navbar-nav ms-auto wow slideInUp">
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="menu.html">Menú</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="galeria.html">Galería</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white active" aria-current="page" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="contacto.html">Contacto</a>
+                        </li>
+                     </ul>
+                     <div class="d-flex">
+                        <button class="btn btn-primary wow slideInRight" data-bs-toggle="modal" data-bs-target="#reservaModal" type="button">Reservar</button>
+                     </div>
+                  </div>
+               </nav>
+            </div>
+         </div>
+      </header>
+      <!-- Modal de reserva -->
+      <div class="modal fade" id="reservaModal" tabindex="-1" aria-labelledby="reservaModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <h5 class="modal-title" id="reservaModalLabel">Reserva tu mesa</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+               </div>
+               <div class="modal-body">
+                  <form class="reservation-form js-wa" novalidate data-intro="¡Hola, Mi Jardín! Quiero reservar una mesa.">
+                     <div class="row reservation-form">
+                        <div class="col-lg-12 formrow mb-3">
+                           <input type="date" class="form-control w-100" data-label="Fecha" required aria-label="Fecha">
+                        </div>
+                        <div class="col-lg-12 formrow mb-3">
+                           <div class="arrowadd"><select class="form-control" data-label="Hora" required ><option value="" disabled selected>Hora</option><option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option><option>2:30 PM</option><option>3:00 PM</option><option>3:30 PM</option><option>4:00 PM</option><option>4:30 PM</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option><option>10:00 PM</option></select></div>
+                           <div class="input-group-prepend"><img src="images/clock.png" alt="" width="24" height="24"></div>
+                        </div>
+                        <div class="col-lg-12 formrow mb-3">
+                           <div class="arrowadd"><select class="form-control" data-label="Personas" required><option value="" disabled selected>Personas</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>Más de 12</option></select></div>
+                           <div class="input-group-prepend"><img src="images/user.png" alt="" width="23" height="26"></div>
+                        </div>
+                        <div class="col-lg-12 formrow formbtn">
+                           <button type="submit" class="btn btn-primary w-100"><i class="fa fa-whatsapp" aria-hidden="true"></i>Reservar por WhatsApp</button>
+                        </div>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+      <main>
+         <section class="banner-inner border-zigzag-up" style="background-image: url('images/bg-nosotros.webp');">
+            <div class="container">
+                <h1 class="banner-title text-uppercase text-center text-white wow slideInLeft">Quiénes somos</h1>
+            </div>
+         </section>
+
+         <section class="rule-war py-110 border-zigzag-up">
+            <div class="container max-880">
+               <h4 class="letter-spacing-0 text-default text-center mb-0 wow slideInRight">Mi Jardín abrió sus puertas en 2016 en Cabrera con una idea sencilla: buena comida, buen ambiente y el trato de familia que nos caracteriza.</h4>
+            </div>
+         </section>
+         <section class="story-boxes">
+            <div class="container-fluid p-0 m-0">
+               <div class="row m-0 align-items-center">
+                  <div class="col-md-6 p-0">
+                     <div class="story-img wow slideInLeft">
+                        <img src="images/nosotros-1.webp" alt="Calamares rebozados" loading="lazy" width="840" height="580">
+                     </div>
+                  </div>
+                  <div class="col-md-6 p-0">
+                     <div class="story-content text-center wow slideInRight">
+                        <h4 class="text-default mb-3 text-uppercase">Nuestra cocina</h4>
+                        <p>Del horno de leña salen nuestras pizzas artesanales, con nombres de los rincones más lindos de Cabrera. Además: pescados y mariscos frescos, carnes a la parrilla y el sabor criollo de siempre.</p>
+                     </div>
+                  </div>
+               </div>
+               <div class="row m-0 align-items-center flex-col-reverse">
+                  <div class="col-md-6 p-0">
+                     <div class="story-content text-center wow slideInLeft">
+                        <h4 class="text-default mb-3 text-uppercase">Desde 2016</h4>
+                        <p>Mi Jardín, by Martincito, nació con ganas de compartir la buena mesa dominicana. Hoy seguimos igual: cocinando con cariño y recibiéndote como en casa.</p>
+                     </div>
+                  </div>
+                  <div class="col-md-6 p-0">
+                     <div class="story-img wow slideInRight">
+                        <img src="images/nosotros-2.webp" alt="Churrasco con tostones" loading="lazy" width="840" height="580">
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <section class="Testimonial-block py-110 primary-bg content-white">
+            <div class="container">
+               <div class="testimonial-bar text-center lema wow slideInUp">
+                  <i class="primary fa fa-quote-left" aria-hidden="true"></i>
+                  <p class="reviewbar">Te invitamos a disfrutar de una experiencia gastronómica única, con una variedad de platos deliciosos y nuestras pizzas artesanales hechas al horno de leña.</p>
+                  <h6 class="review-name primary font-Av">– Mi Jardín Resto Bar</h6>
+               </div>
+            </div>
+         </section>
+
+         <section class="private-dining booktable-bg py-180 border-zigzag-up parallex">
+            <div class="container text-center">
+               <h4 class="text-white mb-5 wow slideInLeft">RESERVAS Y PEDIDOS</h4>
+               <div class="btn-row wow slideInRight">
+                  <a href="https://wa.me/18095898484?text=%C2%A1Hola%2C%20Mi%20Jard%C3%ADn%21" target="_blank" rel="noopener" class="btn btn-primary btn-white"><i class="fa fa-whatsapp" aria-hidden="true"></i>Escríbenos</a>
+                  <a href="tel:+18095898484" class="btn btn-primary"><i class="fa fa-phone" aria-hidden="true"></i>(809) 589-8484</a>
+               </div>
+            </div>
+         </section>      </main>
+      <footer class="footer">
+         <div class="main-footer sky-bg py-50">
+            <div class="container">
+               <div class="row">
+                  <h4 class="footer-title text-center text-uppercase wow slideInLeft">Encuéntranos</h4>
+                  <div class="row">
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInLeft">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="tel:+18095898484">
+                                    <i class="fa fa-phone" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Llámanos</h4>
+                                       <p>(809) 589-8484</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInUp">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="https://maps.app.goo.gl/igGLEeUxffZT9WiJ7" target="_blank" rel="noopener">
+                                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Ubicación</h4>
+                                       <p>Cabrera, María Trinidad Sánchez<br>República Dominicana</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInRight">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="mailto:alonzo2581@hotmail.com">
+                                    <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Correo</h4>
+                                       <p>alonzo2581@hotmail.com</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="copyright-bar white-bg py-50">
+            <div class="container">
+               <ul class="social-media d-md-flex align-items-center justify-content-center wow slideInLeft">
+                  <li><a href="https://wa.me/18095898484" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
+                  <li><a href="tel:+18095898484" aria-label="Llamar"><i class="fa fa-phone" aria-hidden="true"></i></a></li>
+                  <li><a href="https://maps.app.goo.gl/igGLEeUxffZT9WiJ7" target="_blank" rel="noopener" aria-label="Google Maps"><i class="fa fa-map-marker" aria-hidden="true"></i></a></li>
+               </ul>
+               <p class="text-default text-center mb-0 wow slideInRight">© 2026 Mi Jardín Resto Bar · Desde 2016</p>
+            </div>
+         </div>
+      </footer>
+      <script src="js/jquery.min.js"></script>
+      <script src="js/bootstrap.js"></script>
+      <script src="js/backtotop.js"></script>
+      <script src="js/animate.js"></script>
+      <script src="js/mijardin.js"></script>
+   </body>
+</html>

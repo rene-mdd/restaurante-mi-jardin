@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Galería | Mi Jardín Resto Bar</title>
+      <meta name="description" content="Fotos de nuestros platos: pizzas al horno de leña, mariscos, carnes y sabor criollo.">
+      <link rel="canonical" href="https://restaurantemijardin.com/galeria.html">
+      <meta property="og:type" content="restaurant">
+      <meta property="og:title" content="Galería | Mi Jardín Resto Bar">
+      <meta property="og:description" content="Fotos de nuestros platos: pizzas al horno de leña, mariscos, carnes y sabor criollo.">
+      <meta property="og:image" content="https://restaurantemijardin.com/images/hero-2.webp">
+      <meta property="og:locale" content="es_DO">
+      <meta name="theme-color" content="#111111">
+      <link rel="icon" type="image/png" href="images/favicon.png">
+      <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="stylesheet" href="css/font-awesome.min.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
+      <link rel="stylesheet" href="font/stylesheet.css">
+      <link rel="stylesheet" href="css/bootstrap.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/responsive.css">
+      <link rel="stylesheet" href="css/animate.min.css">
+      <link rel="stylesheet" href="css/mijardin.css">
+   </head>
+   <body>
+      <a href="#" id="toTopBtn" class="cd-top text-replace js-cd-top cd-top--fade-out" aria-label="Subir"><i class="fa fa-caret-up" aria-hidden="true"></i></a>
+      <header class="header-area sticky">
+         <div class="container">
+            <div class="row">
+               <nav class="navbar navbar-expand-lg navbar-light p-0">
+                  <a class="navbar-brand p-0 wow slideInLeft" href="index.html"><img src="images/logo.webp" alt="Mi Jardín Resto Bar" width="360" height="152"></a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Abrir menú">
+                     <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                     <ul class="navbar-nav ms-auto wow slideInUp">
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="menu.html">Menú</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white active" aria-current="page" href="galeria.html">Galería</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item me-5">
+                           <a class="nav-link p-0 text-white" href="contacto.html">Contacto</a>
+                        </li>
+                     </ul>
+                     <div class="d-flex">
+                        <button class="btn btn-primary wow slideInRight" data-bs-toggle="modal" data-bs-target="#reservaModal" type="button">Reservar</button>
+                     </div>
+                  </div>
+               </nav>
+            </div>
+         </div>
+      </header>
+      <!-- Modal de reserva -->
+      <div class="modal fade" id="reservaModal" tabindex="-1" aria-labelledby="reservaModalLabel" aria-hidden="true">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <h5 class="modal-title" id="reservaModalLabel">Reserva tu mesa</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+               </div>
+               <div class="modal-body">
+                  <form class="reservation-form js-wa" novalidate data-intro="¡Hola, Mi Jardín! Quiero reservar una mesa.">
+                     <div class="row reservation-form">
+                        <div class="col-lg-12 formrow mb-3">
+                           <input type="date" class="form-control w-100" data-label="Fecha" required aria-label="Fecha">
+                        </div>
+                        <div class="col-lg-12 formrow mb-3">
+                           <div class="arrowadd"><select class="form-control" data-label="Hora" required ><option value="" disabled selected>Hora</option><option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option><option>2:30 PM</option><option>3:00 PM</option><option>3:30 PM</option><option>4:00 PM</option><option>4:30 PM</option><option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option><option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option><option>9:00 PM</option><option>9:30 PM</option><option>10:00 PM</option></select></div>
+                           <div class="input-group-prepend"><img src="images/clock.png" alt="" width="24" height="24"></div>
+                        </div>
+                        <div class="col-lg-12 formrow mb-3">
+                           <div class="arrowadd"><select class="form-control" data-label="Personas" required><option value="" disabled selected>Personas</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>Más de 12</option></select></div>
+                           <div class="input-group-prepend"><img src="images/user.png" alt="" width="23" height="26"></div>
+                        </div>
+                        <div class="col-lg-12 formrow formbtn">
+                           <button type="submit" class="btn btn-primary w-100"><i class="fa fa-whatsapp" aria-hidden="true"></i>Reservar por WhatsApp</button>
+                        </div>
+                     </div>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </div>
+      <main>
+         <section class="banner-inner border-zigzag-up" style="background-image: url('images/bg-galeria.webp');">
+            <div class="container">
+                <h1 class="banner-title text-uppercase text-center text-white wow slideInLeft">Galería</h1>
+            </div>
+         </section>
+
+         <div class="gallery-bar py-110">
+            <div class="container">
+               <div class="row">
+               <div class="col-md-4">
+                  <div class="gallery-img mb-4 wow slideInLeft">
+                     <img src="images/galeria-01.webp" alt="Pizza artesanal" loading="lazy" width="720" height="972">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(1)">
+                        <h4>Pizza artesanal</h4>
+                        <p>al horno de leña</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInLeft">
+                     <img src="images/galeria-04.webp" alt="Churrasco" loading="lazy" width="720" height="565">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(4)">
+                        <h4>Churrasco</h4>
+                        <p>con tostones</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInLeft">
+                     <img src="images/galeria-07.webp" alt="Camarones" loading="lazy" width="720" height="1008">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(7)">
+                        <h4>Camarones</h4>
+                        <p>frescos</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInLeft">
+                     <img src="images/galeria-10.webp" alt="Pizza de la casa" loading="lazy" width="720" height="960">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(10)">
+                        <h4>Pizza de la casa</h4>
+                        <p>al horno de leña</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInLeft">
+                     <img src="images/galeria-13.webp" alt="Pepperoni" loading="lazy" width="720" height="1008">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(13)">
+                        <h4>Pepperoni</h4>
+                        <p>al horno de leña</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInLeft">
+                     <img src="images/galeria-16.webp" alt="Camarones" loading="lazy" width="720" height="985">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(16)">
+                        <h4>Camarones</h4>
+                        <p>frescos</p>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="gallery-img mb-4 wow slideInUp">
+                     <img src="images/galeria-02.webp" alt="Sabor criollo" loading="lazy" width="720" height="983">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(2)">
+                        <h4>Sabor criollo</h4>
+                        <p>hecho en casa</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInUp">
+                     <img src="images/galeria-05.webp" alt="Quesadillas" loading="lazy" width="720" height="897">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(5)">
+                        <h4>Quesadillas</h4>
+                        <p>sabor mexicano</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInUp">
+                     <img src="images/galeria-08.webp" alt="A la parrilla" loading="lazy" width="720" height="984">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(8)">
+                        <h4>A la parrilla</h4>
+                        <p>con tostones</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInUp">
+                     <img src="images/galeria-11.webp" alt="Sabor criollo" loading="lazy" width="720" height="960">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(11)">
+                        <h4>Sabor criollo</h4>
+                        <p>hecho en casa</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInUp">
+                     <img src="images/galeria-14.webp" alt="Calamares" loading="lazy" width="720" height="960">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(14)">
+                        <h4>Calamares</h4>
+                        <p>rebozados</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInUp">
+                     <img src="images/galeria-17.webp" alt="Pizza de la casa" loading="lazy" width="720" height="960">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(17)">
+                        <h4>Pizza de la casa</h4>
+                        <p>al horno de leña</p>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="gallery-img mb-4 wow slideInRight">
+                     <img src="images/galeria-03.webp" alt="Calamares" loading="lazy" width="720" height="960">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(3)">
+                        <h4>Calamares</h4>
+                        <p>rebozados</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInRight">
+                     <img src="images/galeria-06.webp" alt="Del mar" loading="lazy" width="720" height="960">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(6)">
+                        <h4>Del mar</h4>
+                        <p>sopa de la casa</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInRight">
+                     <img src="images/galeria-09.webp" alt="Club Sandwich" loading="lazy" width="720" height="967">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(9)">
+                        <h4>Club Sandwich</h4>
+                        <p>con papas fritas</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInRight">
+                     <img src="images/galeria-12.webp" alt="A la parrilla" loading="lazy" width="720" height="984">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(12)">
+                        <h4>A la parrilla</h4>
+                        <p>con papas fritas</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInRight">
+                     <img src="images/galeria-15.webp" alt="Quesadillas" loading="lazy" width="720" height="491">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(15)">
+                        <h4>Quesadillas</h4>
+                        <p>sabor mexicano</p>
+                     </div>
+                  </div>
+                  <div class="gallery-img mb-4 wow slideInRight">
+                     <img src="images/galeria-18.webp" alt="Mi Jardín" loading="lazy" width="720" height="654">
+                     <div class="gallery-overlay" onclick="openModal();currentSlide(18)">
+                        <h4>Mi Jardín</h4>
+                        <p>Resto · Bar</p>
+                     </div>
+                  </div>
+               </div>
+               </div>
+            </div>
+            <div id="myModal" class="gallerymodal">
+               <span class="close cursor" onclick="closeModal()">&times;</span>
+               <div class="modal-content">
+                  <div class="mySlides">
+                     <div class="numbertext">1 / 18</div>
+                     <img src="images/galeria-01.webp" alt="Pizza artesanal" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">2 / 18</div>
+                     <img src="images/galeria-02.webp" alt="Sabor criollo" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">3 / 18</div>
+                     <img src="images/galeria-03.webp" alt="Calamares" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">4 / 18</div>
+                     <img src="images/galeria-04.webp" alt="Churrasco" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">5 / 18</div>
+                     <img src="images/galeria-05.webp" alt="Quesadillas" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">6 / 18</div>
+                     <img src="images/galeria-06.webp" alt="Del mar" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">7 / 18</div>
+                     <img src="images/galeria-07.webp" alt="Camarones" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">8 / 18</div>
+                     <img src="images/galeria-08.webp" alt="A la parrilla" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">9 / 18</div>
+                     <img src="images/galeria-09.webp" alt="Club Sandwich" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">10 / 18</div>
+                     <img src="images/galeria-10.webp" alt="Pizza de la casa" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">11 / 18</div>
+                     <img src="images/galeria-11.webp" alt="Sabor criollo" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">12 / 18</div>
+                     <img src="images/galeria-12.webp" alt="A la parrilla" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">13 / 18</div>
+                     <img src="images/galeria-13.webp" alt="Pepperoni" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">14 / 18</div>
+                     <img src="images/galeria-14.webp" alt="Calamares" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">15 / 18</div>
+                     <img src="images/galeria-15.webp" alt="Quesadillas" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">16 / 18</div>
+                     <img src="images/galeria-16.webp" alt="Camarones" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">17 / 18</div>
+                     <img src="images/galeria-17.webp" alt="Pizza de la casa" style="width:100%" loading="lazy">
+                  </div>
+                  <div class="mySlides">
+                     <div class="numbertext">18 / 18</div>
+                     <img src="images/galeria-18.webp" alt="Mi Jardín" style="width:100%" loading="lazy">
+                  </div>
+                  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+               </div>
+            </div>
+         </div>
+         <section class="Instagram-new py-110 pt-0">
+            <div class="container">
+               <hr>
+               <div class="text-center pt-5">
+                  <i class="fa fa-whatsapp" aria-hidden="true"></i>
+                  <p class="mb-0"><a href="https://wa.me/18095898484?text=%C2%A1Hola%2C%20Mi%20Jard%C3%ADn%21%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" class="text-default">¿Te dio hambre? Pide por WhatsApp.</a></p>
+               </div>
+            </div>
+         </section>      </main>
+      <footer class="footer">
+         <div class="main-footer sky-bg py-50">
+            <div class="container">
+               <div class="row">
+                  <h4 class="footer-title text-center text-uppercase wow slideInLeft">Encuéntranos</h4>
+                  <div class="row">
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInLeft">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="tel:+18095898484">
+                                    <i class="fa fa-phone" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Llámanos</h4>
+                                       <p>(809) 589-8484</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInUp">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="https://maps.app.goo.gl/igGLEeUxffZT9WiJ7" target="_blank" rel="noopener">
+                                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Ubicación</h4>
+                                       <p>Cabrera, María Trinidad Sánchez<br>República Dominicana</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-xl-4 col-lg-4 col-md-4">
+                        <div class="footer-widget text-center wow slideInRight">
+                           <ul class="widget-list">
+                              <li>
+                                 <a href="mailto:alonzo2581@hotmail.com">
+                                    <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                                    <div class="details">
+                                       <h4 class="text-uppercase font-Av">Correo</h4>
+                                       <p>alonzo2581@hotmail.com</p>
+                                    </div>
+                                 </a>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="copyright-bar white-bg py-50">
+            <div class="container">
+               <ul class="social-media d-md-flex align-items-center justify-content-center wow slideInLeft">
+                  <li><a href="https://wa.me/18095898484" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa fa-whatsapp" aria-hidden="true"></i></a></li>
+                  <li><a href="tel:+18095898484" aria-label="Llamar"><i class="fa fa-phone" aria-hidden="true"></i></a></li>
+                  <li><a href="https://maps.app.goo.gl/igGLEeUxffZT9WiJ7" target="_blank" rel="noopener" aria-label="Google Maps"><i class="fa fa-map-marker" aria-hidden="true"></i></a></li>
+               </ul>
+               <p class="text-default text-center mb-0 wow slideInRight">© 2026 Mi Jardín Resto Bar · Desde 2016</p>
+            </div>
+         </div>
+      </footer>
+      <script src="js/jquery.min.js"></script>
+      <script src="js/bootstrap.js"></script>
+      <script src="js/backtotop.js"></script>
+      <script src="js/animate.js"></script>
+      <script src="js/mijardin.js"></script>
+      <script>
+         var slideIndex = 1;
+         function plusSlides(n) { showSlides(slideIndex += n); }
+         function currentSlide(n) { showSlides(slideIndex = n); }
+         function showSlides(n) {
+            var slides = document.getElementsByClassName('mySlides');
+            if (n > slides.length) slideIndex = 1;
+            if (n < 1) slideIndex = slides.length;
+            for (var i = 0; i < slides.length; i++) slides[i].style.display = 'none';
+            slides[slideIndex - 1].style.display = 'block';
+         }
+         showSlides(slideIndex);
+         document.addEventListener('keydown', function (ev) {
+            if (document.getElementById('myModal').style.display !== 'block') return;
+            if (ev.key === 'Escape') closeModal();
+            if (ev.key === 'ArrowRight') plusSlides(1);
+            if (ev.key === 'ArrowLeft') plusSlides(-1);
+         });
+      </script>
+   </body>
+</html>
