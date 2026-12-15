@@ -99,7 +99,7 @@ a {
 	cursor:pointer;
 }
 a:hover{
-	color:#f2c40f;
+	color:#fe4e2b;
 }
 a,li{
 	transition:0.5s ease all;
@@ -121,7 +121,7 @@ a:focus,button:focus,button:focus, input:focus, select:focus, textarea:focus{
 	overflow-y:hidden;
 }
 body::selection{
-	background: #f2c40f;
+	background: #fe4e2b;
 }
 h1{
 	font-size: 3.125rem;
@@ -203,7 +203,7 @@ img {
 	color:#000000;
 }
 .primary{
-	color:#f2c40f;
+	color:#fe4e2b;
 }
 .secondry{
 	color:#000000;
@@ -228,7 +228,7 @@ img {
 	background-color:#000000;
 }
 .primary-bg{
-	background-color:#f2c40f;
+	background-color:#fe4e2b;
 }
 .secondry-bg{
 	background-color:#000000;
@@ -258,31 +258,31 @@ img {
     outline: none !important;
 }
 .btn-primary {
-    background: #f2c40f;
-    border-color: #f2c40f;
+    background: #fe4e2b;
+    border-color: #fe4e2b;
 }
 .btn-primary:hover , .btn-primary:focus {
-    color: #f2c40f;
+    color: #fe4e2b;
     background: #ffffff;
-    border-color: #f2c40f;
+    border-color: #fe4e2b;
     box-shadow: inset 0 -50px 0 #ffffff !important;
 }
 .btn-outline {
     border-color: #ffffff;
 }
 .btn-outline:hover , .btn-outline:focus {
-    background: #f2c40f;
+    background: #fe4e2b;
     border-color: #ffffff;
     color: #ffffff;
-    box-shadow: inset 0 -50px 0 #f2c40f !important;
+    box-shadow: inset 0 -50px 0 #fe4e2b !important;
 }
 .btn-black {
     background: #000000;
 }
 .btn-black:hover , .btn-black:focus {
-    color: #f2c40f;
+    color: #fe4e2b;
     background: #ffffff;
-    border-color: #f2c40f;
+    border-color: #fe4e2b;
     box-shadow: inset 0 -50px 0 #ffffff !important;
 }
 
@@ -372,7 +372,7 @@ input::-webkit-calendar-picker-indicator{
    left: 5px;
    width: 20px;
    height: 20px;
-   color: #f2c40f;
+   color: #fe4e2b;
 }
 .reservation-form .form-control#date {
     background-image: url('../images/calender.png');
@@ -434,7 +434,7 @@ input[type=time]::-webkit-calendar-picker-indicator {
     top: 50%;
     transform: translate(0px, -50%);
     font-size: 16px;
-    color: #f2c40f;
+    color: #fe4e2b;
     background-image: url(../images/dropdown.png);
     background-position: center;
     background-repeat: no-repeat;
@@ -475,7 +475,7 @@ form.keepup-form .formrow .input-group-append button.btn.btn-secondary {
 }
 form.keepup-form .formrow .input-group-append button.btn.btn-secondary:hover {
     transform: translate(10px, 0px);
-    color: #f2c40f;
+    color: #fe4e2b;
 }
 .form-control::placeholder {
     font-size: 16px;
@@ -529,7 +529,7 @@ a#toTopBtn {
     position: fixed !important;
     top: 0 !important;
     width: 100%;
-    background: #f2c40f !important;
+    background: #fe4e2b !important;
     z-index: 100;
     animation: stuckMoveDown .6s;
 }
@@ -627,7 +627,7 @@ ul.dropdown-menu {
 }
 .footer .main-footer .footer-widget ul.widget-list li a:hover i {
     transform: rotate(90deg);
-    background: #f2c40f;
+    background: #fe4e2b;
 }
 .footer .main-footer .footer-widget ul.widget-list li a:hover i::before {
     transform: rotate(-90deg);
@@ -636,7 +636,7 @@ ul.dropdown-menu {
     transition: .5s ease;
 }
 .footer .main-footer .footer-widget ul.widget-list li a:hover .details p {
-    color: #f2c40f;
+    color: #fe4e2b;
 }
 .footer .main-footer .footer-widget ul.widget-list li a i::before {
     transform: rotate(-45deg);
@@ -657,7 +657,7 @@ ul.dropdown-menu {
 }
 
 .copyright-bar ul.social-media li a {
-    background-color: #f2c40f;
+    background-color: #fd5728;
     width: 40px;
     height: 40px;
     display: flex;
@@ -971,8 +971,8 @@ ul.dropdown-menu {
     margin: 0 3.5px;
 }
 .Testimonial-block .carousel-indicators button.active {
-    border-color: #f2c40f;
-    background: #f2c40f;
+    border-color: #fe4e2b;
+    background: #fe4e2b;
 }
 .content-white.Testimonial-block .carousel-indicators button {
     border: 1px solid #ffffff;
@@ -1033,7 +1033,7 @@ ul.dropdown-menu {
     margin: 0 20px;
 }
 .tabs-bar .nav .nav-link.active , .tabs-bar .nav .nav-link:hover{
-    border-bottom: 1px solid #f2c40f;
+    border-bottom: 1px solid #fe4e2b;
     color: #000000;
 }
 ul.menu-listing li .leftbar {
@@ -1112,7 +1112,7 @@ ul.menu-listing li {
 }
 .insta-box .overlay i {
     font-size: 40px;
-    color: #f2c40f;
+    color: #fe4e2b;
 }
 .insta-box:hover .overlay {
     opacity: 1;
@@ -1476,7 +1476,7 @@ section.Reservation-bar {
     font-weight: 600;
 }
 .blogs-sidebar .sidebar-blogs-listing ul li a:hover h5 {
-    color: #f2c40f;
+    color: #fe4e2b;
 }
 .blogs-sidebar .sidebar-blogs-listing ul li .date {
     margin: 0 0;
@@ -1560,7 +1560,7 @@ section.Reservation-bar {
 }
 
 .bg-yellow {
-	background-color: #f2c40f;
+	background-color: #fd5728;
 }
 
 .coffee-color h2,

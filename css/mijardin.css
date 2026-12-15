@@ -1,20 +1,15 @@
-/* Mi Jardín: ajustes de marca sobre la plantilla */
-.primary { color: #a88400; }
-.home-banner .primary, .private-dining .primary, .bg-default .primary { color: #f2c40f; }
-.fixed-header { background: #111111 !important; }
-.fixed-header .btn-primary { background: #f2c40f; border-color: #f2c40f; color: #111111; }
-.btn-primary, .btn-primary:active { color: #111111 !important; }
-.btn-primary:hover, .btn-primary:focus { color: #111111 !important; border-color: #111111; }
-.btn-primary.btn-white { background: #ffffff; border-color: #ffffff; }
-.btn-primary.btn-white:hover { background: #f2c40f; border-color: #f2c40f; box-shadow: none !important; }
-.btn-outline:hover, .btn-outline:focus { color: #111111; }
-.book-order-bar .btn-white, .order-menu .btn-white { border-color: #111111 !important; }
-.primary-bg, .primary-bg h2, .primary-bg h4, .primary-bg h5, .primary-bg p,
-.primary-bg .text-white, .primary-bg .gallery-content { color: #111111 !important; }
-.primary-bg .gallery-content { border-color: #111111 !important; }
-.Testimonial-block.primary-bg .fa-quote-left { color: #111111 !important; }
-.gallery-block.primary-bg .border { border-color: #ffffff !important; }
-.footer .main-footer .footer-widget ul.widget-list li a:hover .details p { color: #a88400; }
+/* Mi Jardín: colores de la plantilla; dorado y negro del logo solo en títulos y botones */
+/* títulos con color */
+.primary { color: #b58f00; }
+.home-banner .primary, .private-dining .primary, .videos-bar .primary { color: #f2c40f; }
+.primary-bg .primary, .primary-bg .fa-quote-left { color: #ffffff !important; }
+.Testimonial-block.primary-bg .testimonial-bar p.reviewbar { color: #ffffff; }
+/* botones: dorado con texto negro, o negro con texto dorado */
+.btn-primary, .btn-primary:active { background: #f2c40f !important; border-color: #f2c40f !important; color: #111111 !important; }
+.btn-primary:hover, .btn-primary:focus { background: #111111 !important; border-color: #111111 !important; color: #f2c40f !important; box-shadow: none !important; }
+.btn-primary.btn-white, .btn-black, .fixed-header .btn-primary { background: #111111 !important; border-color: #111111 !important; color: #f2c40f !important; }
+.btn-primary.btn-white:hover, .btn-black:hover, .fixed-header .btn-primary:hover { background: #f2c40f !important; border-color: #f2c40f !important; color: #111111 !important; box-shadow: none !important; }
+.btn-outline:hover, .btn-outline:focus { background: #f2c40f; border-color: #f2c40f; color: #111111; box-shadow: none !important; }
 .navbar-brand img { height: 84px; width: auto; }
 img { height: auto; }
 .insta-box img, .home-banner .carousel-inner .item img { object-fit: cover; }
@@ -24,8 +19,7 @@ img { height: auto; }
 .menu-note { font-family: 'Futura PT'; letter-spacing: 1px; color: #6c757d; margin: -14px 0 18px; font-size: 15px; }
 .menu-sizes { font-size: 14px; color: #6c757d; }
 .precios-nota { font-size: 15px; color: #6c757d; }
-.copyright-bar ul.social-media li a { font-size: 22px; color: #111111; }
-.copyright-bar ul.social-media li a:hover { color: #f2c40f; }
+.copyright-bar ul.social-media li a { font-size: 22px; }
 .lema { max-width: 860px; margin: 0 auto; }
 .btn-whatsapp i, .btn i.fa { margin-right: 8px; }
 .insta-box a { display: block; height: 100%; }
@@ -34,7 +28,7 @@ img { height: auto; }
 .videos-bar h4 { font-size: 40px; font-weight: bold; font-family: 'Futura PT'; letter-spacing: 2px; }
 .video-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
 .video-card { margin: 0; }
-.video-card video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #222; border: 3px solid #f2c40f; }
+.video-card video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #222; border: 3px solid #fe4e2b; }
 .video-card figcaption { color: #ffffff; text-align: center; font-family: 'Futura PT'; letter-spacing: 1px; margin-top: 10px; font-size: 15px; }
 @media (max-width: 991px) {
   .navbar-brand img { height: 60px; }
